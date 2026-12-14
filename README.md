@@ -1,4 +1,7 @@
 # Stephanie M. Wyatt Contact Information
+
+[![Deploy to xmit](https://github.com/adamdjbrett/stephaniewyatt-tel-11ty/actions/workflows/xmit-deploy.yml/badge.svg?branch=master)](https://github.com/adamdjbrett/stephaniewyatt-tel-11ty/actions/workflows/xmit-deploy.yml)
+
 [stephaniewyatt.tel](https://www.stephaniewyatt.tel)
 
 [![Build Status](https://travis-ci.org/adamdjbrett/stephaniewyatt-tel-11ty.svg?branch=master)](https://travis-ci.org/adamdjbrett/stephaniewyatt-tel-11ty/)
@@ -113,3 +116,5 @@ DEBUG=* npx eleventy
 
 ## Credits
 [humans.txt](/pages/humans.njk)
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
